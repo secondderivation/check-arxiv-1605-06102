@@ -1,0 +1,76 @@
+{
+  "paper": "1605.06102v2",
+  "doi": "10.1088/1475-7516/2017/08/019",
+  "checked": "2026-12-08T08:45:28+00:00",
+  "paper_files": [
+    {
+      "name": "1605.06102v2.pdf",
+      "url": "https://arxiv.org/pdf/1605.06102v2",
+      "sha256": "ddefa3ecc774f4dfdf89076b7e1488bd361438ccbf0acd94564c2138efb17ba1"
+    },
+    {
+      "name": "1605.06102v2-src.tar.gz",
+      "url": "https://arxiv.org/src/1605.06102v2",
+      "sha256": "870a5abd76abef58da9f3544392238270f00b7479d9376c54d937947d358042d"
+    }
+  ],
+  "data_and_software": [
+    {
+      "name": "CLASS-v2.4.5-1b0882f64dde.tar.gz",
+      "url": "https://codeload.github.com/lesgourg/class_public/tar.gz/1b0882f64dde1dc1bc5da349438bc25532276f84",
+      "sha256": "e92ad245335abe48c1bd9050fed25ba1ebdb9ca179755854f7c2904fd001e721"
+    },
+    {
+      "name": "hi_class_v1-d4fa0e7ba3de.tar.gz",
+      "url": "https://codeload.github.com/miguelzuma/hi_class_public/tar.gz/d4fa0e7ba3de7ebf8cb0ff16c0cd30f5b2fc4eda",
+      "sha256": "8a5dd093cd3eddf3d9ef66752788dc468885c71b885de0ec4fa6ec47f2f9456a"
+    }
+  ],
+  "plans": [
+    {
+      "file": "PROTOCOL.md",
+      "revision": "5a36848a04afbc591a75d9337c751511f8770aea",
+      "sha256": "516b2c33a5edfdad464fdceab987600c5336b9385b5fe1cbe0688fe3030f9011",
+      "date": "2026-12-08T12:07:49+00:00"
+    },
+    {
+      "file": "PROTOCOL-AMENDMENT-1.md",
+      "revision": "16161187a9058f1e588b631e339b70561349c291",
+      "sha256": "a1b0ec9018d4a9f3922d6fd97a2eabbdf18446dc621c8bf3e5d831206838179f",
+      "date": "2026-12-08T13:13:22+00:00"
+    },
+    {
+      "file": "PROTOCOL-AMENDMENT-2.md",
+      "revision": "9e3cbf6243eb9feb65b28e4b4ef1346e5c52479f",
+      "sha256": "a0116f447a3b86d23229ec8628bd919587feeed8111c698efc2bb44b66357e84",
+      "date": "2026-12-09T10:29:09+01:00"
+    },
+    {
+      "file": "PROTOCOL-AMENDMENT-3.md",
+      "revision": "2ce95908c9ef8832db5c6fa8dc6b16052b7e48e8",
+      "sha256": "6da9a4fbe1e9c76cec1fb2edee417c9e919e91fa961e43048f13e1079ca1e09c",
+      "date": "2026-12-09T12:11:54+01:00"
+    }
+  ],
+  "original_routines": {
+    "file": "hiclass_pk.py",
+    "revision": "2ce95908c9ef8832db5c6fa8dc6b16052b7e48e8",
+    "sha256": "26ddebbf87a28d378ddfd08d3d867fe4d9c675858bc992728b5bfa52a0d4efe4",
+    "date": "2026-12-09T12:11:54+01:00"
+  },
+  "summary_sources": [
+    {
+      "file": "c2.json",
+      "revision": "bad1b7d74d695fa6319e6bc9b3a3eb41ec715f93",
+      "sha256": "a9fc4f77d5c99bfd721bc89d94bd10ff5130175a7c59d0e10d5234a61c7dfa10",
+      "date": "2026-12-09T12:25:41+01:00"
+    },
+    {
+      "file": "paper_values.json",
+      "revision": "5a36848a04afbc591a75d9337c751511f8770aea",
+      "sha256": "769e3b3a5591d01fb18c04d95157ba65fbb13a362ae8e2f26178c7f8dc073cf7",
+      "date": "2026-12-08T12:07:49+00:00"
+    }
+  ],
+  "values_sha256": "2dbe181c6024dcf8ef1540328b1ddfdf0280fc46c01081a717c42908af93a0db"
+}

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Cite the reviewed paper as well as this check."
+title: "Second Derivation review of 1605.06102v2"
+version: 0.1.0-rc2
+authors:
+  - name: Second Derivation
+url: https://github.com/secondderivation/check-arxiv-1605-06102
+references:
+  - type: article
+    title: "hi_class: Horndeski in the Cosmic Linear Anisotropy Solving System"
+    authors:
+      - name: "M. Zumalacarregui"
+      - name: "E. Bellini"
+      - name: "I. Sawicki"
+      - name: "J. Lesgourgues"
+      - name: "P. G. Ferreira"
+    doi: 10.1088/1475-7516/2017/08/019
+    url: https://arxiv.org/abs/1605.06102v2
